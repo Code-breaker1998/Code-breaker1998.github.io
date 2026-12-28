@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durgesh Kadwe links</title>
+<meta name="claude:search" content="A personal link page for a data engineer, in the style of a link-in-bio page. A layered night illustration shows data flowing from databases through a glowing pipeline into a server cluster above a city of server towers. Below it are a monogram with a turning ring, a name and role, three key facts, skill chips, large buttons to LinkedIn, GitHub and Google developer and skills profiles, and a copy-link button.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111113;--card:#1a1a1f;--line:#2c2c34;--ink:#f5f5f7;--grey:#a6a6b0;--red:#e4002b;--red2:#ff3355}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.hero{position:relative;background:#0b0b0d}
+.hero svg{display:block;width:100%;height:clamp(260px,50vh,480px)}
+main{position:relative;background:radial-gradient(60% 420px at 50% 0,rgba(228,0,43,.16),transparent 70%),radial-gradient(circle,#ffffff0d 1px,transparent 1.5px) 0 0/22px 22px}
+.col{max-width:640px;margin:0 auto;padding:0 max(16px,5vw)}
+.id{position:relative;margin-top:-76px;text-align:center}
+.av{position:relative;width:148px;height:148px;margin:0 auto 20px;display:grid;place-items:center}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,var(--red),#ffffff 18%,var(--red2) 34%,transparent 50%,var(--red) 75%,var(--red));animation:spin 8s linear infinite}
+.mono{position:relative;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--red2),var(--red) 58%,#8f001b);color:#fff;font-weight:800;font-stretch:120%;font-size:48px;letter-spacing:-1px;border:6px solid var(--bg);box-shadow:0 20px 50px rgba(228,0,43,.4)}
+h1{font-size:clamp(38px,7.5vw,52px);line-height:1.05;font-weight:800;font-stretch:118%;margin:0 0 10px}
+.role{font-size:19px;font-weight:600;margin:0}
+.place{color:var(--grey);margin:6px 0 0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:34px 0 22px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+.facts div{padding:18px 8px;text-align:center}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-size:clamp(26px,5.5vw,34px);line-height:1.1;font-weight:800;font-stretch:118%}
+.facts b em{font-style:normal;color:var(--red2)}
+.facts span{color:var(--grey);font-size:14px;line-height:1.3;display:block;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 34px;padding:0;list-style:none}
+.chips li{padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:#16161b;font-size:14px}
+.chips li:nth-child(3n+1){border-color:#5a1424}
+nav{display:grid;gap:14px}
+.btn{display:flex;align-items:center;gap:16px;min-height:76px;padding:14px 18px;border-radius:20px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .18s,border-color .18s,background .18s,box-shadow .18s}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px);border-color:var(--red);background:#202027;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
+.ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#2a2a32}
+.ic svg{width:24px;height:24px}
+.txt{flex:1;font-weight:700;font-size:17px}
+.txt small{display:block;font-weight:400;font-size:14px;color:var(--grey)}
+.go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--grey);border:1px solid var(--line);transition:color .18s,background .18s,border-color .18s}
+.btn:hover .go{color:#fff;background:var(--red);border-color:var(--red)}
+.btn.main{background:linear-gradient(135deg,#ff2a4f,var(--red) 55%,#b8001f);border-color:transparent;box-shadow:0 14px 34px rgba(228,0,43,.35)}
+.btn.main .ic{background:rgba(255,255,255,.2)}
+.btn.main small{color:#ffe1e6}
+.btn.main .go{color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.main:hover .go{background:#fff;color:var(--red);border-color:#fff}
+.copy{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:22px 0 52px;border:1px dashed #44444f;border-radius:16px;background:transparent;color:var(--grey);font:600 16px Archivo,system-ui,sans-serif;cursor:pointer}
+.copy:hover{color:var(--ink);border-color:var(--red)}
+.copy svg{width:20px;height:20px}
+footer{border-top:1px solid var(--line);padding:24px max(16px,5vw) 34px;text-align:center;color:var(--grey);font-size:14px;background:var(--bg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(580px)}}
+@keyframes blink{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.pk{animation:flow 3.6s linear infinite}
+.pk2{animation-delay:-1.2s}.pk3{animation-delay:-2.4s}
+.win{animation:blink 4s ease-in-out infinite}
+.w2{animation-delay:-1.3s}.w3{animation-delay:-2.6s}
+@media(prefers-reduced-motion:no-preference){.id,.facts,.chips,.btn,.copy{animation:up .6s both}.facts{animation-delay:.08s}.chips{animation-delay:.14s}.btn:nth-child(1){animation-delay:.2s}.btn:nth-child(2){animation-delay:.26s}.btn:nth-child(3){animation-delay:.32s}.btn:nth-child(4){animation-delay:.38s}.copy{animation-delay:.44s}}
+@media(max-width:420px){.btn{gap:12px;padding:12px 14px}.go{display:none}}
+@media(prefers-reduced-motion:reduce){.pk,.win,.ring{animation:none}.btn,.go{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Night illustration: data flows from two databases through a glowing pipeline into a server cluster above a city of server towers">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121218"/><stop offset=".7" stop-color="#2a0f17"/><stop offset="1" stop-color="#3a0d18"/></linearGradient>
+      <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c5c68"/><stop offset="1" stop-color="#25252b"/></linearGradient>
+      <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3355" stop-opacity=".5"/><stop offset="1" stop-color="#ff3355" stop-opacity="0"/></linearGradient>
+      <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3355" stop-opacity=".35"/><stop offset="1" stop-color="#ff3355" stop-opacity="0"/></linearGradient>
+      <radialGradient id="moonglow"><stop offset="0" stop-color="#ffe9ee" stop-opacity=".25"/><stop offset="1" stop-color="#ffe9ee" stop-opacity="0"/></radialGradient>
+      <clipPath id="tube"><rect x="300" y="226" width="580" height="40" rx="20"/></clipPath>
+    </defs>
+    <rect width="1200" height="480" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".6"><circle cx="90" cy="50" r="1.6"/><circle cx="240" cy="96" r="1.2"/><circle cx="410" cy="40" r="1.8"/><circle cx="560" cy="110" r="1.1"/><circle cx="700" cy="56" r="1.5"/><circle cx="820" cy="120" r="1"/><circle cx="880" cy="34" r="1.2"/><circle cx="1140" cy="140" r="1.7"/><circle cx="330" cy="150" r="1"/><circle cx="640" cy="24" r="1.3"/><circle cx="170" cy="20" r="1"/><circle cx="500" cy="80" r="1"/></g>
+    <circle cx="1030" cy="96" r="110" fill="url(#moonglow)"/>
+    <circle cx="1030" cy="96" r="36" fill="#f6ece8"/><circle cx="1045" cy="87" r="36" fill="#15141a" opacity=".92"/>
+    <!-- far city -->
+    <g fill="#1f1d25">
+      <rect x="0" y="290" width="70" height="190"/><rect x="60" y="250" width="50" height="230"/><rect x="120" y="300" width="80" height="180"/><rect x="380" y="270" width="60" height="210"/><rect x="450" y="300" width="90" height="180"/><rect x="560" y="260" width="56" height="220"/><rect x="630" y="300" width="80" height="180"/><rect x="720" y="280" width="64" height="200"/><rect x="1090" y="250" width="56" height="230"/><rect x="1150" y="290" width="50" height="190"/>
+    </g>
+    <!-- near city -->
+    <g fill="#2a2830">
+      <rect x="0" y="340" width="110" height="140"/><rect x="300" y="330" width="80" height="150"/><rect x="400" y="350" width="110" height="130"/><rect x="530" y="320" width="70" height="160"/><rect x="620" y="345" width="120" height="135"/><rect x="760" y="330" width="80" height="150"/><rect x="1100" y="340" width="100" height="140"/>
+      <rect x="563" y="296" width="4" height="24"/><rect x="796" y="306" width="4" height="24"/>
+    </g>
+    <circle class="win" cx="565" cy="294" r="3.5" fill="#ff3355"/><circle class="win w2" cx="798" cy="304" r="3.5" fill="#ff3355"/>
+    <g fill="#ff3355">
+      <rect class="win" x="20" y="360" width="10" height="6"/><rect class="win w2" x="60" y="390" width="10" height="6"/><rect class="win w3" x="320" y="350" width="10" height="6"/><rect class="win" x="420" y="370" width="10" height="6"/><rect class="win w2" x="470" y="400" width="10" height="6"/><rect class="win w3" x="548" y="340" width="10" height="6"/><rect class="win" x="650" y="365" width="10" height="6"/><rect class="win w2" x="700" y="395" width="10" height="6"/><rect class="win w3" x="780" y="350" width="10" height="6"/><rect class="win" x="1120" y="360" width="10" height="6"/><rect class="win w3" x="1160" y="392" width="10" height="6"/>
+    </g>
+    <g fill="#55535e"><rect x="80" y="270" width="8" height="5"/><rect x="140" y="320" width="8" height="5"/><rect x="400" y="290" width="8" height="5"/><rect x="590" y="280" width="8" height="5"/><rect x="740" y="300" width="8" height="5"/><rect x="1110" y="272" width="8" height="5"/><rect x="430" y="420" width="8" height="5"/><rect x="680" y="420" width="8" height="5"/></g>
+    <rect y="440" width="1200" height="40" fill="#0b0b0d"/>
+    <!-- databases -->
+    <ellipse cx="220" cy="438" rx="100" ry="12" fill="#000" opacity=".65"/>
+    <g transform="translate(160 170)">
+      <rect y="18" width="120" height="70" fill="#d9d9de"/><rect x="76" y="18" width="44" height="70" fill="#a4a4ad"/>
+      <ellipse cx="60" cy="88" rx="60" ry="16" fill="#a4a4ad"/><ellipse cx="60" cy="18" rx="60" ry="16" fill="#f5f5f7"/>
+      <rect x="12" y="44" width="40" height="5" rx="2" fill="#e4002b"/><circle cx="62" cy="47" r="3" fill="#ff3355" class="win"/>
+    </g>
+    <g transform="translate(160 276)">
+      <rect y="18" width="120" height="130" fill="#d9d9de"/><rect x="76" y="18" width="44" height="130" fill="#a4a4ad"/>
+      <ellipse cx="60" cy="148" rx="60" ry="16" fill="#a4a4ad"/><ellipse cx="60" cy="18" rx="60" ry="16" fill="#f5f5f7"/>
+      <rect x="12" y="48" width="40" height="5" rx="2" fill="#e4002b"/><rect x="12" y="80" width="28" height="5" rx="2" fill="#7a7a85"/><rect x="12" y="110" width="34" height="5" rx="2" fill="#7a7a85"/>
+    </g>
+    <!-- pipeline -->
+    <rect x="300" y="266" width="580" height="46" fill="url(#glow)"/>
+    <rect x="280" y="232" width="28" height="28" rx="6" fill="#3a3a44"/>
+    <rect x="300" y="226" width="580" height="40" rx="20" fill="url(#pipe)"/>
+    <rect x="300" y="226" width="580" height="7" rx="3.5" fill="#868693"/>
+    <g clip-path="url(#tube)">
+      <rect class="pk" x="260" y="237" width="46" height="18" rx="5" fill="#ff3355"/>
+      <rect class="pk pk2" x="260" y="237" width="46" height="18" rx="5" fill="#fff"/>
+      <rect class="pk pk3" x="260" y="237" width="46" height="18" rx="5" fill="#ff3355"/>
+    </g>
+    <g fill="#3a3a44"><rect x="400" y="220" width="10" height="52" rx="3"/><rect x="590" y="220" width="10" height="52" rx="3"/><rect x="780" y="220" width="10" height="52" rx="3"/></g>
+    <!-- cluster -->
+    <polygon points="930,180 1090,180 1150,0 870,0" fill="url(#beam)"/>
+    <ellipse cx="1000" cy="438" rx="150" ry="13" fill="#000" opacity=".65"/>
+    <rect x="985" y="372" width="30" height="66" fill="#2f2f37"/>
+    <g transform="translate(900 270)">
+      <polygon points="48,0 96,26 96,80 48,106 0,80 0,26" fill="#e4002b"/><polygon points="48,0 96,26 48,52 0,26" fill="#ff3355"/><polygon points="48,52 96,26 96,80 48,106" fill="#a8001f"/>
+    </g>
+    <g transform="translate(1004 270)">
+      <polygon points="48,0 96,26 96,80 48,106 0,80 0,26" fill="#d9d9de"/><polygon points="48,0 96,26 48,52 0,26" fill="#fff"/><polygon points="48,52 96,26 96,80 48,106" fill="#a4a4ad"/>
+    </g>
+    <g transform="translate(952 180)">
+      <polygon points="48,0 96,26 96,80 48,106 0,80 0,26" fill="#d9d9de"/><polygon points="48,0 96,26 48,52 0,26" fill="#fff"/><polygon points="48,52 96,26 96,80 48,106" fill="#a4a4ad"/>
+    </g>
+  </svg>
+</header>
+
+<main>
+  <div class="col">
+    <section class="id">
+      <div class="av" aria-hidden="true"><div class="ring"></div><div class="mono">DK</div></div>
+      <h1>Durgesh Kadwe</h1>
+      <p class="role">Senior Data Engineer</p>
+      <p class="place">Pune, India · Open source contributor to CNCF projects</p>
+    </section>
+
+    <div class="facts">
+      <div><b>5<em>+</em></b><span>years in data engineering</span></div>
+      <div><b>GCP</b><span>Google Cloud certified</span></div>
+      <div><b>Go</b><span>CNCF open source</span></div>
+    </div>
+
+    <ul class="chips" id="chips"></ul>
+
+    <nav id="btns" aria-label="Profiles"></nav>
+
+    <button class="copy" id="copy" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span id="copyTxt">Copy link to this page</span></button>
+  </div>
+</main>
+
+<footer>Data pipelines on Google Cloud, Go fixes for cloud native projects.</footer>
+
+<script>
+{
+  const icons = {
+    in: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="9" width="4" height="12" rx="1"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h3.8v1.8c.6-1.1 2-2.1 4-2.1 3.3 0 4.2 2 4.2 5.2V21h-4v-6.3c0-1.6-.4-2.7-1.9-2.7-1.6 0-2.1 1.2-2.1 2.8V21h-4z"/></svg>',
+    code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>',
+    dev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4c-2 0-3 1-3 3v2c0 1.5-1 2.5-2.5 3C5 12.5 6 13.5 6 15v2c0 2 1 3 3 3M15 4c2 0 3 1 3 3v2c0 1.5 1 2.5 2.5 3-1.5.5-2.5 1.5-2.5 3v2c0 2-1 3-3 3"/></svg>',
+    badge: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>'
+  };
+  const arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+  const links = [
+    {t: 'LinkedIn', s: 'Experience, posts and contact', u: 'https://www.linkedin.com/in/durgesh-kadwe-b4913017b/', i: 'in', main: true},
+    {t: 'GitHub', s: 'Code-breaker1998', u: 'https://github.com/Code-breaker1998', i: 'code'},
+    {t: 'Google Developer Profile', s: 'g.dev/DurgeshKadwe', u: 'https://g.dev/DurgeshKadwe', i: 'dev'},
+    {t: 'Google Skills', s: 'Google Cloud learning profile', u: 'https://www.skills.google/public_profiles/7aa7c4df-b95b-4720-8aa5-6c278929dede', i: 'badge'}
+  ];
+  const chips = ['Python', 'SQL', 'BigQuery', 'Dataflow', 'Spark', 'Airflow', 'Kafka', 'Kubernetes', 'Terraform', 'GenAI'];
+  document.getElementById('chips').innerHTML = chips.map(c => `<li>${c}</li>`).join('');
+  document.getElementById('btns').innerHTML = links.map(l =>
+    `<a class="btn${l.main ? ' main' : ''}" href="${l.u}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">${icons[l.i]}</span><span class="txt">${l.t}<small>${l.s}</small></span><span class="go" aria-hidden="true">${arrow}</span></a>`
+  ).join('');
+  const txt = document.getElementById('copyTxt');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      txt.textContent = 'Link copied';
+    } catch (e) {
+      txt.textContent = 'Copy the address from your browser bar';
+    }
+    setTimeout(() => { txt.textContent = 'Copy link to this page'; }, 2200);
+  });
+}
+</script>
+</body>
+</html>
